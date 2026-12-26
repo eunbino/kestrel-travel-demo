@@ -11,3 +11,6 @@ shots
 qa-local-report.json
 qa-live-report.json
 qa-report.json
+
+# bid text stays local
+bid_*_proposal.txt
