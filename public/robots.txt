@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eunbino.github.io/kestrel-travel-demo/sitemap.xml
